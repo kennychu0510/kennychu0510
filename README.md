@@ -1,4 +1,4 @@
 
 <div>
-<p>I'm Kenny, currently working as a frontend developer.</p>  
+<p>I'm Kenny, currently working as a AI Software Developer</p>  
 <div/>
